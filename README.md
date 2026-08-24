@@ -68,9 +68,8 @@ I help businesses and individuals build **modern, scalable, and user-focused dig
 ## 📊 GitHub Analytics
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=saikiranreddy-16&show_icons=true&theme=dracula&hide_border=true" />
-
+  <img src="https://github-readme-stats-orpin-six-87.vercel.app/api?username=saikiranreddy-16&show_icons=true&theme=dracula" />
+  <img src="https://github-readme-stats-orpin-six-87.vercel.app/api/top-langs/?username=saikiranreddy-16&layout=compact&theme=dracula" />
 </div>
 
 ---
